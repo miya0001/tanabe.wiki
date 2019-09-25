@@ -41,14 +41,16 @@ https://nodejs.org/ja/
 * Node.js というプログラミング言語のエンジン。
 * 動作テストなどで必要になります。
 
-### ブラウザ
+### その他
+
+#### ブラウザ
 
 * Chrome、Firefox、Edge などの最新版。
 * Internet Explorer は、使わないようにしましょう。（[マイクロソフト、企業にInternet Explorerの使用をやめるよう要請。「IEは技術的負債もたらす」](https://japanese.engadget.com/2019/02/08/internet-explorer-ie/)）
 
-## その他、用意しておいていただきたいもの
+#### メールアドレス
 
-* メールアドレス
+プログラミングをするのに際して、いくつかのサービスにサインアップする必要があります。
 
 ## HTML の構文
 
